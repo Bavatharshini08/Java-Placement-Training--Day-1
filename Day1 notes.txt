@@ -1,0 +1,101 @@
+7th dec 2026
+
+1)
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		int a= sc.nextInt();
+		int b= sc.nextInt();
+		int c=sc.nextInt();
+		
+        a = a + b + c;      
+        b = a - (b + c);    
+        c = a - (b + c);    
+        a = a - (b + c);    
+		System.out.println("after swapping :A="+a+"B="+b+"C="+c);
+	}
+}
+
+
+2)import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a= 5;
+	    int b ;
+		int no = 12345;
+		System.out.println(no%10);
+		no = no/10;
+		System.out.println(no%10);
+		no = no/10;
+		System.out.println(no%10);
+		no = no/10;
+		System.out.println(no%10);
+		no = no/10;
+		System.out.println(no%10);
+		
+	}
+}
+
+
+3)
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a= 5;
+	    int b ;
+		System.out.println("a is :"+a);
+		b=a++;
+		System.out.println("a is :"+a);
+		System.out.println("b is :"+b);
+		b=++a;
+		System.out.println("a is :"+a);
+		System.out.println("b is :"+b);
+		b=a--;
+		System.out.println("a is :"+a);
+		System.out.println("b is :"+b);
+		b=--a;
+		System.out.println("a is :"+a);
+		System.out.println("b is :"+b);
+	}
+}
+
+
+
+4)
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int r = sc.nextInt();
+	    float pi = 3.144f;
+	    float area = pi*r*r;
+	    System.out.println("Area is :" +area);
+	}
+}
+
+
+5)
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    int a = 60;/*0011 1100*/
+	    int b = 13;/*0000 1101*/
+	    int c;
+	    c = a^b;
+	    System.out.println("Ans :" +c);
+	    c=~a;//not
+	     System.out.println("Ans :" +c);
+	    c = a|b;
+	    System.out.println("Ans :" +c);
+	    c= a&b;
+	    System.out.println("Ans :" +c);
+	}
+}
